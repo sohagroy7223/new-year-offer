@@ -1,0 +1,144 @@
+.merriweather-normal {
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+.inter-normal {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.banner {
+    background-image: url(../images/Banner\ Image.png);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    position: relative;
+    width: 1320px;
+    margin: 0 auto;
+    margin-top: 30px;
+    font-family: Merriweather;
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.banner-title {
+    font-size: 32px;
+    color: #ffff;
+}
+.title-data {
+    font-size: 72px;
+    color: #ffff;
+}
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+.off {
+    font-size: 88px;
+    font-weight: bold;
+    color: #ff0000;
+
+    font-family: inter;
+}
+.description {
+    font-size: 24px;
+    font-weight: 500;
+    color: #ff0000;
+    font-family: inter;
+}
+.description-title {
+    font-size: 48px;
+    font-weight: bold;
+    color: #070211;
+}
+.ban {
+    display: block;
+    text-align: center;
+}
+.banner2 {
+    background-image: url(../images/Vectorrr.png);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    position: relative;
+    width: 1320px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+.banner2-title {
+    font-size: 72px;
+    color: #ffff;
+    font-family: Merriweather;
+    width: 642px;
+    line-height: 88px;
+    letter-spacing: 11%;
+}
+.banner2-description {
+    font-size: 18px;
+    color: #ffff;
+    line-height: 30px;
+    width: 697px;
+    font-family: Inter;
+}
+.btn {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Inter;
+}
+.banner2-container {
+    display: flex;
+    padding: 70px;
+    margin-left: 80px;
+}
+.banner2-container img {
+    margin-top: 200px;
+}
+.para {
+    font-size: 32px;
+    font-weight: 600px;
+    line-height: 56px;
+    counter-reset: #070211;
+    font-family: Inter;
+}
+.para span {
+    color: #ff0000;
+}
+.btnn {
+    margin: 16px;
+    padding: 32px;
+    border-radius: 8px;
+    background: #ff0000;
+    color: #ffff;
+    width: 180px;
+
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+}
+.para-container {
+    display: block;
+    align-items: center;
+    text-align: center;
+    background: #c87d7d08;
+    border-radius: 16px;
+    width: 1320px;
+    height: 482px;
+    margin: 0 auto;
+    justify-content: center;
+}
